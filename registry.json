@@ -1,0 +1,145 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "chroma-crucible-ui",
+  "homepage": "https://brajesh31-dev.github.io/chroma-crucible-ui",
+  "items": [
+    {
+      "name": "switch",
+      "type": "registry:file",
+      "title": "Blast Shutter",
+      "description": "Open a pair of glazed leaves around a hot kiln vent.",
+      "files": [
+        {
+          "path": "switch/index.js",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/switch/index.js"
+        },
+        {
+          "path": "switch/styles.css",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/switch/styles.css"
+        },
+        {
+          "path": "switch/LICENSE",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/switch/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "gauge",
+      "type": "registry:file",
+      "title": "Kiln Gauge",
+      "description": "Pour into a graduated vessel and watch the molten meniscus lean and settle.",
+      "files": [
+        {
+          "path": "gauge/index.js",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/gauge/index.js"
+        },
+        {
+          "path": "gauge/styles.css",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/gauge/styles.css"
+        },
+        {
+          "path": "gauge/LICENSE",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/gauge/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "dial",
+      "type": "registry:file",
+      "title": "Refraction Dial",
+      "description": "Scrub a beam through fifteen leaded panes. Fast moves split the highlights.",
+      "files": [
+        {
+          "path": "dial/index.js",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/dial/index.js"
+        },
+        {
+          "path": "dial/styles.css",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/dial/styles.css"
+        },
+        {
+          "path": "dial/LICENSE",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/dial/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "fold",
+      "type": "registry:file",
+      "title": "Facet Fold",
+      "description": "Open the paired lens shutters to reveal the notes in colored light.",
+      "files": [
+        {
+          "path": "fold/index.js",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/fold/index.js"
+        },
+        {
+          "path": "fold/styles.css",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/fold/styles.css"
+        },
+        {
+          "path": "fold/LICENSE",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/fold/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:file",
+      "title": "Prism Tabs",
+      "description": "Seat an enamel plate and send reflected pigment across the tray.",
+      "files": [
+        {
+          "path": "tabs/index.js",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/tabs/index.js"
+        },
+        {
+          "path": "tabs/styles.css",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/tabs/styles.css"
+        },
+        {
+          "path": "tabs/LICENSE",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/tabs/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "notice",
+      "type": "registry:file",
+      "title": "Cast Notice",
+      "description": "Stamp a warm glass tile, then watch it chill and contract on dismissal.",
+      "files": [
+        {
+          "path": "notice/index.js",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/notice/index.js"
+        },
+        {
+          "path": "notice/styles.css",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/notice/styles.css"
+        },
+        {
+          "path": "notice/LICENSE",
+          "type": "registry:file",
+          "target": "~/public/chroma-crucible-ui/notice/LICENSE"
+        }
+      ]
+    }
+  ]
+}
