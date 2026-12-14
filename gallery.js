@@ -1,4 +1,4 @@
-import './src/index.js';
+import './index.js';
 const q=id=>document.getElementById(id);
 q('lamp').addEventListener('crucible-change',e=>q('lit').classList.toggle('on',e.detail.checked));
 q('pour').addEventListener('click',()=>q('charge').value+=17);
