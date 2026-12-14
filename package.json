@@ -1,0 +1,15 @@
+{
+  "name": "chroma-crucible-ui",
+  "version": "1.0.0",
+  "description": "Six stained-glass Web Components for motion-rich interfaces",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": "github:brajesh31-dev/chroma-crucible-ui",
+  "main": "./src/index.js",
+  "exports": {".": "./src/index.js", "./theme.css": "./src/theme.css"},
+  "files": ["src", "docs", "LICENSE", "README.md", "CHANGELOG.md"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test":"node --test","build":"node scripts/build.mjs","check":"npm test && npm run build && npm pack --dry-run"},
+  "keywords":["web-components","custom-elements","css-animation","stained-glass","ui-kit"]
+}

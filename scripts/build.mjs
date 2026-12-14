@@ -1,0 +1,1 @@
+import {mkdir,copyFile,cp} from 'node:fs/promises';await mkdir('dist',{recursive:true});for(const name of ['index.html','browser-smoke.html','gallery.css','gallery.js','LICENSE'])await copyFile(name,'dist/'+name);await cp('src','dist/src',{recursive:true});await copyFile('LICENSE','dist/NOTICE.txt');

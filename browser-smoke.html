@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Component browser smoke tests</title>
+<crucible-switch>Light</crucible-switch><crucible-gauge value="28"></crucible-gauge><crucible-dial></crucible-dial><crucible-fold>Details</crucible-fold><crucible-tabs labels="Ink,Glass"></crucible-tabs><crucible-notice></crucible-notice><button id="trigger">Trigger</button><pre id="result" role="status"></pre>
+<script type="module">
+import './src/index.js';
+const q=s=>document.querySelector(s), internal=(tag,s)=>q('crucible-'+tag).shadowRoot.querySelector(s);
+const checks=[];
+function check(truth, label){checks.push({truth,label});}
+const sw=q('crucible-switch');internal('switch','button').click();check(sw.checked&&internal('switch','button').getAttribute('aria-checked')==='true','Switch enables');
+sw.setAttribute('disabled','');internal('switch','button').click();check(sw.checked,'Disabled switch stays unchanged');
+const gauge=q('crucible-gauge');gauge.value=102;check(internal('gauge','[role=progressbar]').getAttribute('aria-valuenow')==='100','Gauge clamps');
+const dial=internal('dial','input');dial.value='64';dial.dispatchEvent(new Event('input'));check(q('crucible-dial').value===64,'Dial updates');
+internal('fold','summary').click();await new Promise(r=>setTimeout(r,100));check(q('crucible-fold').hasAttribute('open'),'Native fold reflects user action');
+internal('tabs','button').dispatchEvent(new KeyboardEvent('keydown',{key:'End',bubbles:true}));check(q('crucible-tabs').active===1&&internal('tabs','#tab-1').getAttribute('aria-selected')==='true','Keyboard tab selection');
+const notice=q('crucible-notice');const trigger=q('#trigger');trigger.focus();notice.show('<b>safe text</b>');const msg=internal('notice','.message');check(!msg.querySelector('b')&&msg.textContent==='<b>safe text</b>','Notice safely renders plain text');
+const dismiss=internal('notice','button');dismiss.focus();dismiss.click();check(internal('notice','.tile').hidden&&document.activeElement===trigger,'Notice closes and restores focus');
+q('#result').textContent=checks.map(({truth,label})=>(truth?'PASS ':'FAIL ')+label).join('\n');document.documentElement.dataset.result=checks.every(x=>x.truth)?'passed':'failed';
+</script></html>
