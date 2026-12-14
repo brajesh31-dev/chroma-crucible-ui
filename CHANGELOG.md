@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0
+
+- Split the hot-glass kit into six individually authored component folders, while preserving v1.2 behavior and umbrella exports.
+- Added single-file ESM entries, isolated demos and docs, per-component scoped archives, and a static shadcn file registry.
+- Added isolated offline installation, stylesheet export checks, and standalone browser registration checks.
+
 ## 1.2.0
 
 - Built a cohesive hot-glass bench with six distinct fixtures and original materials.
