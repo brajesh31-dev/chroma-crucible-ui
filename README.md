@@ -6,12 +6,12 @@
 
 | Component | What it does |
 | --- | --- |
-| Enamel Toggle | Switch-like setting control with a sliding glass bead. |
-| Kiln Gauge | Numeric progress bar with bounded molten-color flow. |
-| Refraction Dial | Native range control with an enamel thumb. |
-| Facet Fold | Native disclosure with a hinged content entrance. |
-| Prism Tabs | Keyboard-operated tabs and moving swatch reflections. |
-| Cast Notice | Dismissible, politely announced status message. |
+| Blast Shutter | Paired enamel leaves part around a glowing kiln vent. |
+| Kiln Gauge | Graduated vessel with a spring-driven liquid meniscus. |
+| Refraction Dial | Native range and speed-sensitive optics across fifteen leaded glass facets. |
+| Facet Fold | Native disclosure with paired, rim-mounted optical shutters. |
+| Prism Tabs | Keyboard-operated enamel plates with spill lighting. |
+| Cast Notice | Dismissible cast tile with a cooling trace and polite live announcement. |
 
 ## Run or use locally
 
@@ -30,7 +30,7 @@ Serve the project over HTTP, not a file URL. To embed, copy `src/index.js` and i
 <crucible-gauge value="42" label="Kiln charge"></crucible-gauge>
 ```
 
-A generated tarball may be installed with `npm install ./chroma-crucible-ui-1.0.0.tgz`; then import `chroma-crucible-ui`. This documentation does not assert public npm availability.
+A generated tarball may be installed with `npm install ./chroma-crucible-ui-1.2.0.tgz`; then import `chroma-crucible-ui`. This documentation does not assert public npm availability.
 
 ## Contributing
 
