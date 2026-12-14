@@ -23,10 +23,13 @@
 <circle cx="220" cy="220" r="187" stroke="#21152d" stroke-width="8"/>
 </g><circle cx="220" cy="220" r="192" stroke="#d59bb0" stroke-width="1"/></svg><span class="light-sweep"></span></div></section>
 <section id="lab" aria-labelledby="lab-heading"><p class="overline">Interactive component gallery</p><h2 id="lab-heading">The firing bench</h2><p class="lead">Turn the lamp on, sweep the color, or pour a new layer. No network or application state is needed.</p>
+<article class="flagship" aria-labelledby="lens-title">
+ <div class="flagship-copy"><p class="index">03 / FLAGSHIP INPUT</p><h3 id="lens-title">Refraction Dial</h3><p>Drag across the glass or scrub the dial. A quick flick separates the pink and green light; let go to see the colors settle back into the lead.</p><p class="muted-move">Keyboard: tab to Color shift, then use the arrow keys.</p><div id="reflected" class="sample" aria-hidden="true"></div></div>
+ <crucible-dial id="angle" label="Color shift" value="42"></crucible-dial>
+</article>
 <div class="grid">
 <article><span class="index">01 / STATE</span><h3>Enamel Toggle</h3><p>A molten bead crosses a small track when the lamp is lit.</p><crucible-switch id="lamp">Enamel lamp</crucible-switch><div id="lit" class="sample" aria-hidden="true"></div></article>
 <article><span class="index">02 / PROGRESS</span><h3>Kiln Gauge</h3><p>Pigment flows as the kiln fills. The numeric value stays readable.</p><crucible-gauge id="charge" value="23"></crucible-gauge><div class="actions"><button type="button" id="pour">Pour +17</button><button type="button" id="empty">Empty</button></div></article>
-<article><span class="index">03 / INPUT</span><h3>Refraction Dial</h3><p>Scrub or use the arrow keys to tune the reflected color.</p><crucible-dial id="angle" label="Color shift" value="42"></crucible-dial><div id="reflected" class="sample" aria-hidden="true"></div></article>
 <article><span class="index">04 / DISCLOSURE</span><h3>Facet Fold</h3><p>Lift the enamel face to read what's underneath.</p><crucible-fold><span slot="summary">Open pigment notes</span>Thin warm layers reveal the glass beneath. The fold uses the browser’s native disclosure behavior.</crucible-fold></article>
 <article><span class="index">05 / NAVIGATION</span><h3>Prism Tabs</h3><p>Switch swatches to sweep a reflected highlight across the selected pane.</p><crucible-tabs labels="Amber,Violet,Rose" label="Enamel swatches"><span slot="panel-0">Amber · honey and copper</span><span slot="panel-1">Violet · dusk and plum</span><span slot="panel-2">Rose · hibiscus and blush</span></crucible-tabs></article>
 <article><span class="index">06 / FEEDBACK</span><h3>Cast Notice</h3><p>The notice lands like a small poured tile. Dismiss it when you’re done.</p><button type="button" id="cast">Cast a notice</button><crucible-notice id="notice"></crucible-notice></article>
