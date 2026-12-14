@@ -17,3 +17,6 @@ Use CSS custom properties `--cc-ink`, `--cc-muted`, `--cc-surface`, `--cc-accent
 ### Refraction Dial optics
 
 The pane is a touch and mouse shortcut to the native range; keyboard users can adjust the same value using the labelled input. The gesture moves the light source in two axes. Swipe velocity separates the reflected colors, while a damped spring returns the light to the selected value. A cancelled pointer gesture restores the value from before the gesture (and emits only a corrective input event when needed). The prism itself is decorative and does not add a tab stop. With reduced motion, the chosen color and light position update directly rather than interpolating.
+### Firing bench mechanics
+
+The switch, gauge, fold, tabs, and notice share a damped numerical integrator but retain separate state and authored surfaces. The toggle opens a pair of blast shutters; the gauge tilts and damps its free surface on changes; the fold rotates a left and a right lens leaf; the selected tab seats and spills reflected pigment onto its tray; and dismissed notices leave a short non-interactive cooling trace after the accessible element hides. The dial has its own gesture-driven optics and local relief across fifteen facets. Springs snap directly to final states when reduced motion is enabled.
