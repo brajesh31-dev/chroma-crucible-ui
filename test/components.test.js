@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {clamp,tabIndexFor,components,register,stepOptic,opticGesture} from '../src/index.js';
+import {clamp,tabIndexFor,components,register,stepOptic,opticGesture} from '../index.js';
 import {readFile} from 'node:fs/promises';
 test('numeric input remains bounded and deterministic',()=>{assert.equal(clamp(-1),0);assert.equal(clamp(150),100);assert.equal(clamp('36.5'),36.5);assert.equal(clamp(Infinity),0);assert.equal(clamp('nonsense'),0);});
 test('roving tabs wrap and navigate to endpoints',()=>{assert.equal(tabIndexFor('ArrowRight',2,3),0);assert.equal(tabIndexFor('ArrowLeft',0,3),2);assert.equal(tabIndexFor('Home',2,3),0);assert.equal(tabIndexFor('End',0,3),2);assert.equal(tabIndexFor('Enter',0,3),-1);assert.equal(tabIndexFor('Home',0,0),-1);});
