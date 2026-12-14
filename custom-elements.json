@@ -1,0 +1,439 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "README.md",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "switch/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "CrucibleSwitch",
+          "description": "Open a pair of glazed leaves around a hot kiln vent.",
+          "tagName": "crucible-switch",
+          "customElement": true,
+          "attributes": [
+            {
+              "name": "checked",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Whether the vent is open."
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Disables the switch."
+            },
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Accessible name override."
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "checked",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Reflected switch state."
+            }
+          ],
+          "slots": [
+            {
+              "name": "",
+              "description": "Switch caption."
+            }
+          ],
+          "events": [
+            {
+              "name": "crucible-change",
+              "type": {
+                "text": "CustomEvent<{checked:boolean}>"
+              },
+              "description": "User changes the state."
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CrucibleSwitch",
+          "declaration": {
+            "name": "CrucibleSwitch",
+            "module": "switch/index.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "crucible-switch",
+          "declaration": {
+            "name": "CrucibleSwitch",
+            "module": "switch/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "gauge/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "CrucibleGauge",
+          "description": "Pour into a graduated vessel and watch the molten meniscus lean and settle.",
+          "tagName": "crucible-gauge",
+          "customElement": true,
+          "attributes": [
+            {
+              "name": "value",
+              "type": {
+                "text": "number"
+              },
+              "description": "Progress from 0 to 100."
+            },
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Meaningful process label."
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "value",
+              "type": {
+                "text": "number"
+              },
+              "description": "Current clamped value."
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CrucibleGauge",
+          "declaration": {
+            "name": "CrucibleGauge",
+            "module": "gauge/index.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "crucible-gauge",
+          "declaration": {
+            "name": "CrucibleGauge",
+            "module": "gauge/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "dial/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "CrucibleDial",
+          "description": "Scrub a beam through fifteen leaded panes. Fast moves split the highlights.",
+          "tagName": "crucible-dial",
+          "customElement": true,
+          "attributes": [
+            {
+              "name": "value",
+              "type": {
+                "text": "number"
+              },
+              "description": "Integer from 0 to 100."
+            },
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Accessible range label."
+            },
+            {
+              "name": "disabled",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Disables range and pointer interaction."
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "value",
+              "type": {
+                "text": "number"
+              },
+              "description": "Current clamped value."
+            }
+          ],
+          "events": [
+            {
+              "name": "crucible-input",
+              "type": {
+                "text": "CustomEvent<{value:number}>"
+              },
+              "description": "Value changed during editing; cancellation can emit the rolled-back value."
+            },
+            {
+              "name": "crucible-change",
+              "type": {
+                "text": "CustomEvent<{value:number}>"
+              },
+              "description": "User commits a value."
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CrucibleDial",
+          "declaration": {
+            "name": "CrucibleDial",
+            "module": "dial/index.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "crucible-dial",
+          "declaration": {
+            "name": "CrucibleDial",
+            "module": "dial/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "fold/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "CrucibleFold",
+          "description": "Open the paired lens shutters to reveal the notes in colored light.",
+          "tagName": "crucible-fold",
+          "customElement": true,
+          "attributes": [
+            {
+              "name": "open",
+              "type": {
+                "text": "boolean"
+              },
+              "description": "Whether the detail panel is open."
+            }
+          ],
+          "slots": [
+            {
+              "name": "summary",
+              "description": "Disclosure summary."
+            },
+            {
+              "name": "",
+              "description": "Body content."
+            }
+          ],
+          "events": [
+            {
+              "name": "crucible-change",
+              "type": {
+                "text": "CustomEvent<{open:boolean}>"
+              },
+              "description": "User toggles the native disclosure."
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CrucibleFold",
+          "declaration": {
+            "name": "CrucibleFold",
+            "module": "fold/index.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "crucible-fold",
+          "declaration": {
+            "name": "CrucibleFold",
+            "module": "fold/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "tabs/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "CrucibleTabs",
+          "description": "Seat an enamel plate and send reflected pigment across the tray.",
+          "tagName": "crucible-tabs",
+          "customElement": true,
+          "attributes": [
+            {
+              "name": "labels",
+              "type": {
+                "text": "string"
+              },
+              "description": "Comma-separated tab names."
+            },
+            {
+              "name": "active",
+              "type": {
+                "text": "number"
+              },
+              "description": "Zero-based selected index."
+            },
+            {
+              "name": "label",
+              "type": {
+                "text": "string"
+              },
+              "description": "Accessible tablist label."
+            }
+          ],
+          "members": [
+            {
+              "kind": "field",
+              "name": "active",
+              "type": {
+                "text": "number"
+              },
+              "description": "Reflected selected index."
+            }
+          ],
+          "slots": [
+            {
+              "name": "panel-0",
+              "description": "Example numbered panel slot. Additional tabs use the same panel-<index> naming."
+            },
+            {
+              "name": "panel-1",
+              "description": "Example numbered panel slot. Additional tabs use the same panel-<index> naming."
+            },
+            {
+              "name": "panel-2",
+              "description": "Example numbered panel slot. Additional tabs use the same panel-<index> naming."
+            }
+          ],
+          "events": [
+            {
+              "name": "crucible-change",
+              "type": {
+                "text": "CustomEvent<{active:number}>"
+              },
+              "description": "User changes selection."
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CrucibleTabs",
+          "declaration": {
+            "name": "CrucibleTabs",
+            "module": "tabs/index.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "crucible-tabs",
+          "declaration": {
+            "name": "CrucibleTabs",
+            "module": "tabs/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "notice/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "CrucibleNotice",
+          "description": "Stamp a warm glass tile, then watch it chill and contract on dismissal.",
+          "tagName": "crucible-notice",
+          "customElement": true,
+          "members": [
+            {
+              "kind": "method",
+              "name": "show",
+              "description": "Show a one-line plain-text notice and announce it politely.",
+              "parameters": [
+                {
+                  "name": "message",
+                  "type": {
+                    "text": "string"
+                  },
+                  "description": "Notice text."
+                }
+              ],
+              "return": {
+                "type": {
+                  "text": "void"
+                }
+              }
+            },
+            {
+              "kind": "method",
+              "name": "dismiss",
+              "description": "Close the notice and return focus when appropriate.",
+              "return": {
+                "type": {
+                  "text": "void"
+                }
+              }
+            }
+          ],
+          "events": [
+            {
+              "name": "crucible-dismiss",
+              "type": {
+                "text": "CustomEvent<Record<string, never>>"
+              },
+              "description": "The notice was dismissed."
+            }
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "kind": "js",
+          "name": "CrucibleNotice",
+          "declaration": {
+            "name": "CrucibleNotice",
+            "module": "notice/index.js"
+          }
+        },
+        {
+          "kind": "custom-element-definition",
+          "name": "crucible-notice",
+          "declaration": {
+            "name": "CrucibleNotice",
+            "module": "notice/index.js"
+          }
+        }
+      ]
+    }
+  ]
+}
