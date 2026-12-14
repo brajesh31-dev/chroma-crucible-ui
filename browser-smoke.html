@@ -9,6 +9,15 @@ const sw=q('crucible-switch');internal('switch','button').click();check(sw.check
 sw.setAttribute('disabled','');internal('switch','button').click();check(sw.checked,'Disabled switch stays unchanged');
 const gauge=q('crucible-gauge');gauge.value=102;check(internal('gauge','[role=progressbar]').getAttribute('aria-valuenow')==='100','Gauge clamps');
 const dial=internal('dial','input');dial.value='64';dial.dispatchEvent(new Event('input'));check(q('crucible-dial').value===64,'Dial updates');
+const pane=internal('dial','.optics'), bounds=pane.getBoundingClientRect(), x=bounds.left+bounds.width*.15, y=bounds.top+bounds.height*.5;
+pane.setPointerCapture=()=>{}; // Synthetic pointer fixtures do not have a browser-managed capture.
+const pointer=(kind,info={})=>new PointerEvent(kind,{bubbles:true,composed:true,pointerId:7,pointerType:'mouse',button:0,clientX:x,clientY:y,...info});
+let dialCommits=0;q('crucible-dial').addEventListener('crucible-change',()=>dialCommits++);
+pane.dispatchEvent(pointer('pointerdown'));check(Math.abs(q('crucible-dial').value-15)<=1,'Glass surface maps pointer to native range');
+pane.dispatchEvent(pointer('pointermove',{clientX:bounds.left+bounds.width*.75,clientY:bounds.top+bounds.height*.16}));
+check(Math.abs(q('crucible-dial').value-75)<=1,'Glass drag scrubs dial');
+pane.dispatchEvent(pointer('pointercancel'));check(q('crucible-dial').value===64&&dialCommits===0,'Cancelled glass drag restores value without commit');
+pane.dispatchEvent(pointer('pointerdown'));pane.dispatchEvent(pointer('pointerup'));check(dialCommits===1,'Released glass gesture commits once');
 internal('fold','summary').click();await new Promise(r=>setTimeout(r,100));check(q('crucible-fold').hasAttribute('open'),'Native fold reflects user action');
 internal('tabs','button').dispatchEvent(new KeyboardEvent('keydown',{key:'End',bubbles:true}));check(q('crucible-tabs').active===1&&internal('tabs','#tab-1').getAttribute('aria-selected')==='true','Keyboard tab selection');
 const notice=q('crucible-notice');const trigger=q('#trigger');trigger.focus();notice.show('<b>safe text</b>');const msg=internal('notice','.message');check(!msg.querySelector('b')&&msg.textContent==='<b>safe text</b>','Notice safely renders plain text');
