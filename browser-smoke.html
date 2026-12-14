@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><title>Component browser smoke tests</title>
 <crucible-switch>Light</crucible-switch><crucible-gauge value="28"></crucible-gauge><crucible-dial></crucible-dial><crucible-fold>Details</crucible-fold><crucible-tabs labels="Ink,Glass"></crucible-tabs><crucible-notice></crucible-notice><button id="trigger">Trigger</button><pre id="result" role="status"></pre>
 <script type="module">
-import './src/index.js';
+import './index.js';
 const q=s=>document.querySelector(s), internal=(tag,s)=>q('crucible-'+tag).shadowRoot.querySelector(s);
 const checks=[];
 function check(truth, label){checks.push({truth,label});}
