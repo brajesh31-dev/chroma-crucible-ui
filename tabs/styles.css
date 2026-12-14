@@ -1,0 +1,21 @@
+/* Chroma Crucible UI · Prism Tabs | MIT © 2026 Brajesh Kumar */
+
+:host{display:block;color:var(--cc-ink,#f9ecfa);font:inherit;min-inline-size:0}
+*,*::before,*::after{box-sizing:border-box}
+button,input,summary{font:inherit}
+button,summary{color:inherit;cursor:pointer}
+button{border:1px solid var(--cc-edge,#9d739d);border-radius:.55rem;background:var(--cc-surface,#22172d);padding:.6rem .8rem}
+button:hover{border-color:var(--cc-hot,#ffcf81)}
+:is(button,input,summary):focus-visible{outline:2px solid var(--cc-hot,#ffcf81);outline-offset:4px}
+[hidden]{display:none!important}.muted{color:var(--cc-muted,#dbc6df)}
+.material{background:repeating-conic-gradient(from 10deg at 15% 10%,#ffab78 0 15deg,#f56ab0 15deg 35deg,#975be7 35deg 50deg,#ffe9a5 50deg 65deg);box-shadow:inset 0 0 0 1px #ffffff66}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+ .rail{display:flex;gap:.36rem;flex-wrap:wrap;perspective:15rem;padding:.2rem .05rem .55rem}
+ .rail button{font-size:.91rem;font-weight:740;min-block-size:62px;min-inline-size:3.35rem;position:relative;border:1px solid #8d687d;border-bottom:3px solid #281c31;border-radius:.46rem;background:linear-gradient(140deg,#332a3e,#23192d);padding:.18rem .45rem .25rem;box-shadow:0 .22rem .24rem #140e1b,0 0 0 #170e20;transform-origin:center 75%;transform:translateY(.1rem) rotateX(12deg);transition:transform .28s}
+ .rail button[aria-selected=true]{border-color:var(--pigment);background:linear-gradient(145deg,#635067,#211828);transform:translateY(calc(.64rem*(1 - var(--seat,1)))) rotateX(calc(-36deg*(1 - var(--seat,1))));box-shadow:0 .14rem .38rem #17101d,0 0 calc(var(--spill,1)*.55rem) color-mix(in srgb,var(--pigment) 45%,transparent)}
+ .chip{display:block;width:1.18rem;height:.77rem;border:1px solid #ffe0c3;border-radius:14% 28% 14% 28%;margin:.15rem auto .22rem;background:linear-gradient(137deg,#fff1b8 2%,var(--pigment) 39%,#4b2449 83%);box-shadow:inset .09rem -.09rem .1rem #270f2f95,0 .13rem .12rem #110c16;transform:rotate(-11deg) skewX(-8deg)}
+ .panels{position:relative;background:radial-gradient(ellipse at var(--ray,50%) 0,color-mix(in srgb,var(--pigment,#ffbd76) 34%,transparent),transparent 72%),linear-gradient(160deg,#35253c,#271d31);border:1px solid #94747f;border-radius:.63rem;box-shadow:inset 0 .21rem .28rem #190d2085;overflow:hidden}
+ .panel{position:relative;padding:.7rem .75rem .81rem;min-block-size:3.8rem;display:grid;align-items:center;overflow-wrap:anywhere;isolation:isolate}
+ .panel:focus-visible{outline:2px solid var(--cc-hot,#ffcf81);outline-offset:-3px}
+ .panel:not([hidden])::after{content:"";pointer-events:none;position:absolute;inset:0;z-index:-1;background:linear-gradient(113deg,transparent 30%,color-mix(in srgb,var(--pigment) 43%,transparent) 52%,transparent 70%);opacity:var(--spill,0);transform:translateX(calc(var(--ray,50%) - 50%))}
