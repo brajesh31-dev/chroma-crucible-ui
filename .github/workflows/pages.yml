@@ -25,7 +25,7 @@ jobs:
           google-chrome --headless --no-sandbox --disable-gpu --allow-file-access-from-files --virtual-time-budget=3000 --dump-dom "file://$PWD/browser-smoke.html" > /tmp/chroma.html
           grep -q 'data-result="passed"' /tmp/chroma.html
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
