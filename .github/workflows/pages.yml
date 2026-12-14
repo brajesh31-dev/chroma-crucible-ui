@@ -19,6 +19,11 @@ jobs:
         with:
           node-version: '22'
       - run: npm run check
+      - name: Browser interactions
+        run: |
+          google-chrome --headless --no-sandbox --disable-gpu --allow-file-access-from-files --virtual-time-budget=3000 --dump-dom "file://$PWD/browser-smoke.html" > /tmp/chroma.html
+          grep -q 'data-result="passed"' /tmp/chroma.html
+      - run: printf '{"commit":"%s"}\n' "$GITHUB_SHA" > dist/version.json
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
