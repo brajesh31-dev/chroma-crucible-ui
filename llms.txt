@@ -1,0 +1,28 @@
+# Chroma Crucible UI
+
+> Six original, MIT-licensed hot-glass Web Components by Brajesh Kumar. The umbrella registers all six. A standalone component module, a named umbrella subpath, or a component package registers only that tag.
+
+Serve HTML and ES modules over HTTP. Each standalone entry includes its shadow stylesheet; the separate stylesheet export is optional and intended for inspecting/adapting shadow styling. The controls use no external runtime dependencies, external fonts, or graphics assets. Set labels appropriate to your application. Preserve the native inputs and reduced-motion state.
+
+## Components
+
+- [Blast Shutter](https://brajesh31-dev.github.io/chroma-crucible-ui/switch/): `<crucible-switch>`; [README](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/switch/README.md); [standalone module](https://brajesh31-dev.github.io/chroma-crucible-ui/switch/index.js); [shadcn file item](https://brajesh31-dev.github.io/chroma-crucible-ui/r/switch.json).
+- [Kiln Gauge](https://brajesh31-dev.github.io/chroma-crucible-ui/gauge/): `<crucible-gauge>`; [README](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/gauge/README.md); [standalone module](https://brajesh31-dev.github.io/chroma-crucible-ui/gauge/index.js); [shadcn file item](https://brajesh31-dev.github.io/chroma-crucible-ui/r/gauge.json).
+- [Refraction Dial](https://brajesh31-dev.github.io/chroma-crucible-ui/dial/): `<crucible-dial>`; [README](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/dial/README.md); [standalone module](https://brajesh31-dev.github.io/chroma-crucible-ui/dial/index.js); [shadcn file item](https://brajesh31-dev.github.io/chroma-crucible-ui/r/dial.json).
+- [Facet Fold](https://brajesh31-dev.github.io/chroma-crucible-ui/fold/): `<crucible-fold>`; [README](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/fold/README.md); [standalone module](https://brajesh31-dev.github.io/chroma-crucible-ui/fold/index.js); [shadcn file item](https://brajesh31-dev.github.io/chroma-crucible-ui/r/fold.json).
+- [Prism Tabs](https://brajesh31-dev.github.io/chroma-crucible-ui/tabs/): `<crucible-tabs>`; [README](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/tabs/README.md); [standalone module](https://brajesh31-dev.github.io/chroma-crucible-ui/tabs/index.js); [shadcn file item](https://brajesh31-dev.github.io/chroma-crucible-ui/r/tabs.json).
+- [Cast Notice](https://brajesh31-dev.github.io/chroma-crucible-ui/notice/): `<crucible-notice>`; [README](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/notice/README.md); [standalone module](https://brajesh31-dev.github.io/chroma-crucible-ui/notice/index.js); [shadcn file item](https://brajesh31-dev.github.io/chroma-crucible-ui/r/notice.json).
+
+## Integration
+
+- [Component API](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/docs/components.md): attributes, properties, slots, methods, types, and events.
+- [Custom Elements Manifest](https://brajesh31-dev.github.io/chroma-crucible-ui/custom-elements.json): machine-readable public API, with one module per component.
+- [Accessibility](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/docs/accessibility.md): semantics, keyboard paths, cancellation, and reduced motion.
+- [Release guide](https://github.com/brajesh31-dev/chroma-crucible-ui/blob/main/docs/release.md): exact Pages build, local tarballs, and registry distinctions.
+- [Version](https://brajesh31-dev.github.io/chroma-crucible-ui/version.json): currently deployed commit and, where available, package version.
+
+The umbrella package identity is `chroma-crucible-ui`. Scoped component tarballs are named `@brajesh31-dev/chroma-crucible-ui-<slug>`. A GitHub release archive or shadcn file entry does not imply publication to npmjs.com. In a configured shadcn app, `npx shadcn@4.24.1 add https://brajesh31-dev.github.io/chroma-crucible-ui/r/dial.json` copies a native browser module, not a React package.
+
+## Authoring
+
+Canonical behavior is in each component's `component.js`, with `styles.css` alongside it and shared helpers in `shared/runtime.js`. Regenerate the independent entries with `npm run bundle:components`; never edit a generated `<slug>/index.js` directly.
