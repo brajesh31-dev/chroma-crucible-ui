@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Chroma Crucible: the hot-glass workshop</title>
+<desc id="desc">A glowing stained-glass wheel split into copper, violet, teal and amber panes, set in a dark workshop.</desc>
+<defs>
+<radialGradient id="room" cx=".76" cy=".5" r=".66"><stop stop-color="#472335"/><stop offset="1" stop-color="#18131d"/></radialGradient>
+<linearGradient id="fire" x2="1" y2="1"><stop stop-color="#fff0ab"/><stop offset=".54" stop-color="#fa8c48"/><stop offset="1" stop-color="#8e374b"/></linearGradient>
+<linearGradient id="sea" x2="1" y2="1"><stop stop-color="#97ebd7"/><stop offset="1" stop-color="#166064"/></linearGradient>
+<linearGradient id="violet" x2="1" y2="1"><stop stop-color="#eac4ff"/><stop offset="1" stop-color="#663f88"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#f7d7c2" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="26" fill="url(#room)"/><rect x="21" y="21" width="1158" height="318" rx="18" fill="url(#grid)" stroke="#ab7866" stroke-opacity=".55"/>
+<path d="M47 66h172m-172 230h481m557-230h67m-99 230h99" stroke="#efac77" stroke-opacity=".55"/>
+<circle cx="886" cy="180" r="151" fill="none" stroke="#efa476" stroke-dasharray="1 9" stroke-width="2"/>
+<circle cx="886" cy="180" r="138" fill="#1b1820" stroke="#cd927b" stroke-width="3"/>
+<g stroke="#392531" stroke-width="6" stroke-linejoin="round">
+<path d="M886 180 855 68 919 63 971 95 919 149Z" fill="url(#fire)"/>
+<path d="M886 180 919 149 971 95 1006 146 1006 206 938 205Z" fill="url(#sea)"/>
+<path d="M886 180 938 205 1006 206 974 259 918 295 906 222Z" fill="url(#violet)"/>
+<path d="M886 180 906 222 918 295 853 293 800 263 846 211Z" fill="url(#fire)"/>
+<path d="M886 180 846 211 800 263 766 206 766 148 833 152Z" fill="url(#sea)"/>
+<path d="M886 180 833 152 766 148 802 98 855 68Z" fill="url(#violet)"/>
+</g>
+<path d="m886 132 42 24v48l-42 24-42-24v-48Z" fill="#fff0ab" stroke="#754b50" stroke-width="5"/>
+<path d="M864 171l22-22 22 22-22 39Z" fill="#f0a660"/>
+<g fill="#f3bda0" font-family="system-ui,sans-serif"><text x="48" y="109" font-size="17" letter-spacing="4.5">HOT-GLASS WORKSHOP</text><text x="45" y="180" font-size="59" font-weight="730" fill="#fff4e8">Chroma Crucible</text><text x="48" y="223" font-size="23">Stained-glass controls shaped by light and motion.</text><text x="48" y="278" font-size="16" letter-spacing="2.6">SIX NATIVE WEB COMPONENTS</text></g>
+</svg>
