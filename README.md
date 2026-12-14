@@ -1,41 +1,43 @@
 # Chroma Crucible UI
 
-**Heat. Hue. Hinge.** Six motion-first Web Components inspired by stained glass and molten enamel. All artwork is inline SVG or CSS, with no third-party assets, fonts, or runtime dependencies.
+**Heat. Hue. Hinge.** Six motion-first controls built as a hot-glass workshop. The v1.2 fixture artwork, timelines, and tag contracts remain, but each control now works as a self-contained standalone module and a separately installable package.
 
-[Open the Pages gallery](https://brajesh31-dev.github.io/chroma-crucible-ui/) · [Component API](docs/components.md) · [Accessibility](docs/accessibility.md) · [Release guide](docs/release.md)
+[Open the Pages gallery](https://brajesh31-dev.github.io/chroma-crucible-ui/) · [Component API](docs/components.md) · [Accessibility](docs/accessibility.md) · [Release guide](docs/release.md) · [Architecture](docs/architecture.md) · [Support](SUPPORT.md) · [Security](SECURITY.md)
 
-| Component | What it does |
+| Component / demo | Standalone package |
 | --- | --- |
-| Blast Shutter | Paired enamel leaves part around a glowing kiln vent. |
-| Kiln Gauge | Graduated vessel with a spring-driven liquid meniscus. |
-| Refraction Dial | Native range and speed-sensitive optics across fifteen leaded glass facets. |
-| Facet Fold | Native disclosure with paired, rim-mounted optical shutters. |
-| Prism Tabs | Keyboard-operated enamel plates with spill lighting. |
-| Cast Notice | Dismissible cast tile with a cooling trace and polite live announcement. |
+| [Blast Shutter](https://brajesh31-dev.github.io/chroma-crucible-ui/switch/) · [README](switch/README.md) | `@brajesh31-dev/chroma-crucible-ui-switch` |
+| [Kiln Gauge](https://brajesh31-dev.github.io/chroma-crucible-ui/gauge/) · [README](gauge/README.md) | `@brajesh31-dev/chroma-crucible-ui-gauge` |
+| [Refraction Dial](https://brajesh31-dev.github.io/chroma-crucible-ui/dial/) · [README](dial/README.md) | `@brajesh31-dev/chroma-crucible-ui-dial` |
+| [Facet Fold](https://brajesh31-dev.github.io/chroma-crucible-ui/fold/) · [README](fold/README.md) | `@brajesh31-dev/chroma-crucible-ui-fold` |
+| [Prism Tabs](https://brajesh31-dev.github.io/chroma-crucible-ui/tabs/) · [README](tabs/README.md) | `@brajesh31-dev/chroma-crucible-ui-tabs` |
+| [Cast Notice](https://brajesh31-dev.github.io/chroma-crucible-ui/notice/) · [README](notice/README.md) | `@brajesh31-dev/chroma-crucible-ui-notice` |
 
-## Run or use locally
+## Install one or all
 
-```sh
-npm test
-npm run build
-python -m http.server 8080 --directory dist
-npm pack
-```
-
-Serve the project over HTTP, not a file URL. To embed, copy `src/index.js` and import it in a module; optional theme tokens are in `src/theme.css`.
+Copy a component’s self-contained `index.js` to a static project and load it as a module. No other components or CSS assets are required for that entry. For example:
 
 ```html
-<script type="module" src="./src/index.js"></script>
-<crucible-switch>Enamel lamp</crucible-switch>
-<crucible-gauge value="42" label="Kiln charge"></crucible-gauge>
+<script type="module" src="./dial/index.js"></script>
+<crucible-dial label="Color shift" value="42"></crucible-dial>
 ```
 
-A generated tarball may be installed with `npm install ./chroma-crucible-ui-1.2.0.tgz`; then import `chroma-crucible-ui`. This documentation does not assert public npm availability.
+Install a scoped component tarball attached to the versioned GitHub Release, then import that package name. From the umbrella tarball, `import 'chroma-crucible-ui/dial'` registers only the dial, while `import 'chroma-crucible-ui'` registers all six. The existing root classes, helpers, and `chroma-crucible-ui/theme.css` remain available. The scoped names describe the archives, not an assertion that they are on public npm.
 
-## Contributing
+In a configured shadcn project, `npx shadcn@4.24.1 add https://brajesh31-dev.github.io/chroma-crucible-ui/r/dial.json` copies the dial module, its stylesheet source, and license under `public/chroma-crucible-ui/dial/`. This is a native Web Component, not a React dependency.
 
-Use Node 20+, run `npm run check`, and test keyboard navigation and reduced motion. Preserve native semantics and use original project assets only.
+## Develop
 
-## License
+Edit `<component>/component.js` and `<component>/styles.css`. The code shared by all controls lives in `shared/runtime.js`. Run `npm run bundle:components` to regenerate the standalone entries, then `npm run check`. Each generated entry inlines the shared primitives and local styles without importing a sibling or registering any other tag.
 
-MIT © 2026 Brajesh Kumar. The license covers original project source and artwork.
+```sh
+npm run check
+npm run test:browser:isolated
+npm run pack:components
+```
+
+Use Node 20+. The browser check expects Chromium (`CHROME=/path/to/chromium` can override it). `npm run pack:components` writes six standalone tarballs into `component-dist/`; it does not publish them. Serve `dist` over HTTP for a local Pages reproduction.
+
+For tools and integrations: [`llms.txt`](llms.txt), its [`llm.txt`](llm.txt) alias, and the [Custom Elements Manifest](custom-elements.json).
+
+Original code and art, MIT © 2026 Brajesh Kumar.
