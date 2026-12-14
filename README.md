@@ -1,5 +1,9 @@
 # Chroma Crucible UI
 
+![Original workshop banner with a six-pane stained-glass wheel](docs/workshop-banner.svg)
+
+[![Live demo](https://img.shields.io/badge/Live-demo-166c72)](https://brajesh31-dev.github.io/chroma-crucible-ui/) [![GitHub release v1.3.0](https://img.shields.io/badge/Release-v1.3.0-356449)](https://github.com/brajesh31-dev/chroma-crucible-ui/releases/tag/v1.3.0) [![MIT license](https://img.shields.io/badge/License-MIT-614b75)](LICENSE) [![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-444b55)](https://github.com/brajesh31-dev/chroma-crucible-ui/actions)
+
 **Heat. Hue. Hinge.** Six motion-first controls built as a hot-glass workshop. The v1.2 fixture artwork, timelines, and tag contracts remain, but each control now works as a self-contained standalone module and a separately installable package.
 
 [Open the Pages gallery](https://brajesh31-dev.github.io/chroma-crucible-ui/) · [Component API](docs/components.md) · [Accessibility](docs/accessibility.md) · [Release guide](docs/release.md) · [Architecture](docs/architecture.md) · [Support](SUPPORT.md) · [Security](SECURITY.md)
