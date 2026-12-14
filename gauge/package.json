@@ -1,0 +1,35 @@
+{
+  "name": "@brajesh31-dev/chroma-crucible-ui-gauge",
+  "version": "1.3.0",
+  "description": "Pour into a graduated vessel and watch the molten meniscus lean and settle.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/chroma-crucible-ui.git",
+    "directory": "gauge"
+  },
+  "homepage": "https://brajesh31-dev.github.io/chroma-crucible-ui/gauge/",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./styles.css": "./styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "styles.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
