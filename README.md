@@ -6,7 +6,16 @@
 
 **Heat. Hue. Hinge.** Six motion-first controls built as a hot-glass workshop. The v1.2 fixture artwork, timelines, and tag contracts remain, but each control now works as a self-contained standalone module and a separately installable package.
 
-[Open the Pages gallery](https://brajesh31-dev.github.io/chroma-crucible-ui/) · [Component API](docs/components.md) · [Accessibility](docs/accessibility.md) · [Release guide](docs/release.md) · [Architecture](docs/architecture.md) · [Support](SUPPORT.md) · [Security](SECURITY.md)
+[🎨 Open the Pages gallery](https://brajesh31-dev.github.io/chroma-crucible-ui/) · [📚 Component API](docs/components.md) · [🧰 Integration and theming](docs/integration.md) · [Accessibility](docs/accessibility.md) · [Release guide](docs/release.md) · [Architecture](docs/architecture.md) · [Support](SUPPORT.md) · [Security](SECURITY.md)
+
+## Contents
+
+- [Choose a control](#choose-a-control)
+- [Install one or all](#install-one-or-all)
+- [Develop](#develop)
+- [Integration and troubleshooting](docs/integration.md)
+
+## Choose a control
 
 | Component / demo | Standalone package |
 | --- | --- |
