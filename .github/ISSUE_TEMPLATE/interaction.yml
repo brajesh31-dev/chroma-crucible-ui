@@ -1,0 +1,29 @@
+name: Component interaction or accessibility
+description: Report a specific control, keyboard, motion, or packaging behavior
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Blast Shutter
+        - Kiln Gauge
+        - Refraction Dial
+        - Facet Fold
+        - Prism Tabs
+        - Cast Notice
+        - Gallery, installation, or docs
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version, delivery method, browser and input
+      placeholder: v1.3.0, standalone module, Chromium, keyboard
+  - type: textarea
+    id: result
+    attributes:
+      label: Steps, expected outcome, and observed outcome
+      description: Note whether the issue affects state, focus, or only the visual effect. Include reduced-motion setting if relevant.
+    validations:
+      required: true
